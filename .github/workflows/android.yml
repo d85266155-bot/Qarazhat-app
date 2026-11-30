@@ -45,3 +45,4 @@ jobs:
         with:
           name: QARAJAT-APK
           path: source/Qarajat/app/build/outputs/apk/release/app-release.apk
+          
